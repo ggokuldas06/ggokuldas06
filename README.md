@@ -125,7 +125,7 @@ A fully **offline, multimodal Agentic RAG** legal assistant built during my AI L
 <table>
   <tr>
     <td align="center" width="56">🧪</td>
-    <td><b>AI Intern — Spritle Software Solutions</b> &nbsp;·&nbsp; <i>Apr 2025 – Jun 2025</i><br/><sub>On-device vision LLMs for automotive damage detection &amp; repair-cost estimation · voice-routing agent (Google ADK + MCP) · Jira automation &amp; agent observability with CyberGym + OpenLLMetry.</sub></td>
+    <td><b>AI Intern — Spritle Software Solutions</b> &nbsp;·&nbsp; <i>Apr 2026 – curr </i><br/><sub>On-device vision LLMs for automotive damage detection &amp; repair-cost estimation · voice-routing agent (Google ADK + MCP) · Jira automation &amp; agent observability with CyberGym + OpenLLMetry.</sub></td>
   </tr>
   <tr>
     <td align="center" width="56">🔬</td>
