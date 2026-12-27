@@ -7,11 +7,11 @@ import urllib.request
 
 SVG = "assets/contributions.svg"
 COLORS = {
-    "NONE": "#14264A",
-    "FIRST_QUARTILE": "#1F4F9E",
-    "SECOND_QUARTILE": "#3B82F6",
-    "THIRD_QUARTILE": "#85C1FF",
-    "FOURTH_QUARTILE": "#D6EAFF",
+    "NONE": "#151B23",
+    "FIRST_QUARTILE": "#033A16",
+    "SECOND_QUARTILE": "#196C2E",
+    "THIRD_QUARTILE": "#2EA043",
+    "FOURTH_QUARTILE": "#56D364",
 }
 QUERY = """query($login: String!) { user(login: $login) { contributionsCollection {
   contributionCalendar { totalContributions
@@ -35,7 +35,7 @@ def fetch():
     return body["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
 
-def text(x, y, value, size=16, fill="#9DB4D6", font="s4", anchor="start"):
+def text(x, y, value, size=16, fill="#9198A1", font="s4", anchor="start"):
     return (f'<text x="{x}" y="{y}" font-family="{font},system-ui,sans-serif" '
             f'font-size="{size}" fill="{fill}" text-anchor="{anchor}">{value}</text>')
 
@@ -62,7 +62,7 @@ def draw(calendar):
             longest = max(longest, run)
     total = calendar["totalContributions"]
     plural = "" if longest == 1 else "s"
-    out.append(text(30, 180, f"{total:,} contributions in the last year", 16, "#EAF2FF", "s6"))
+    out.append(text(30, 180, f"{total:,} contributions in the last year", 16, "#F0F6FC", "s6"))
     out.append(text(769, 180, f"Longest streak: {longest} day{plural}", anchor="end"))
     return "".join(out)
 

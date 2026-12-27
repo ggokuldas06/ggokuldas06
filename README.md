@@ -5,7 +5,7 @@
   <a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/btn-repos.svg" height="42" alt="Repositories"></a>
 </p>
 
-AI/ML and data science student building end-to-end software, with a focus on machine learning, data-driven products and agentic AI. I work across the full solution, from models and data to the backend and interface, and I'm open to collaborating.
+<img src="assets/intro.svg" width="100%" alt="AI/ML and data science student building end-to-end software, with a focus on machine learning, data-driven products and agentic AI. I work across the full solution, from models and data to the backend and interface, and I&#x27;m open to collaborating.">
 
 ## Projects
 
@@ -27,15 +27,7 @@ AI/ML and data science student building end-to-end software, with a focus on mac
 
 ## Experience
 
-**AI Intern, Spritle Software Solutions** · Apr 2026 – Present
-
-- On-device vision LLMs (Qwen3-VL, Gemma 3n, PaliGemma) for automotive damage detection and repair-cost estimation
-- A voice-routing agent for truck drivers, built with Google ADK and a custom MCP server
-- Jira automation and agent observability with CyberGym and OpenLLMetry
-
-**AI Intern, Artificial Intelligence Lab (Centre of Excellence)** · Nov 2025
-
-- Built LegalAI, the offline multimodal RAG assistant above
+<img src="assets/experience.svg" width="100%" alt="Experience. AI Intern, Spritle Software Solutions, Apr 2026 – Present: On-device vision LLMs (Qwen3-VL, Gemma 3n, PaliGemma) for automotive damage detection and repair-cost estimation; A voice-routing agent for truck drivers, built with Google ADK and a custom MCP server; Jira automation and agent observability with CyberGym and OpenLLMetry. AI Intern, Artificial Intelligence Lab (Centre of Excellence), Nov 2025: Built LegalAI, the offline multimodal RAG assistant above.">
 
 ## Stack
 
