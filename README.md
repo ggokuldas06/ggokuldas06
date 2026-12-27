@@ -5,9 +5,7 @@
   <a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/btn-repos.svg" height="42" alt="Repositories"></a>
 </p>
 
-I'm an AI Intern at **Spritle Software Solutions**, studying AI & ML at Chennai Institute of Technology and Data Science at IIT Madras. I build software that turns natural-language requests into verifiable actions. Right now I'm working on on-device LLM optimization, agent observability and latency-aware inference.
-
-I'm open to collaborating on applied AI, agentic systems and developer tools.
+AI/ML and data science student building end-to-end software, with a focus on machine learning, data-driven products and agentic AI. I work across the full solution, from models and data to the backend and interface, and I'm open to collaborating.
 
 ## Projects
 
@@ -55,10 +53,7 @@ I'm open to collaborating on applied AI, agentic systems and developer tools.
 
 ## Credentials
 
-- **Patent:** Power Theft Detection, No. 202541104584A
-- **B.E. Computer Science (AI & ML)**, Chennai Institute of Technology, CGPA 8.76, 2024–2028
-- **B.S. Data Science**, IIT Madras, CGPA 8.13, 2024–2028
-- **Certifications:** Claude Certified Architect – Foundations, Azure Data Fundamentals, PCAP Python, HackerRank Advanced SQL, IIT Madras Foundation in Data Science
+<img src="assets/credentials.svg" width="100%" alt="Credentials. Education: B.E. Computer Science (AI &amp; ML), Chennai Institute of Technology · 2024–2028, CGPA 8.76; B.S. Data Science, IIT Madras · 2024–2028, CGPA 8.13. Certifications: Claude Certified Architect – Foundations, Anthropic; Azure Data Fundamentals, Microsoft; PCAP Python, Python Institute; Advanced SQL, HackerRank; Foundation in Data Science, IIT Madras. Patent: Power Theft Detection, No. 202541104584A.">
 
 <br>
 
