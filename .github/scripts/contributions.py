@@ -7,11 +7,11 @@ import urllib.request
 
 SVG = "assets/contributions.svg"
 COLORS = {
-    "NONE": "#1A2A21",
-    "FIRST_QUARTILE": "#033A16",
-    "SECOND_QUARTILE": "#196C2E",
-    "THIRD_QUARTILE": "#2EA043",
-    "FOURTH_QUARTILE": "#56D364",
+    "NONE": "#071A0F",
+    "FIRST_QUARTILE": "#0E4429",
+    "SECOND_QUARTILE": "#006D32",
+    "THIRD_QUARTILE": "#26A641",
+    "FOURTH_QUARTILE": "#39D353",
 }
 QUERY = """query($login: String!) { user(login: $login) { contributionsCollection {
   contributionCalendar { totalContributions
