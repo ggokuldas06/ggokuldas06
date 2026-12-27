@@ -1,214 +1,102 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  ggokuldas06 · GitHub Profile README                         ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+# Gokul Das Girish Kumar
 
-<div align="center">
+**AI engineer building agentic systems, LLM applications, and the backends that run them.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:059669,100:34D399&height=200&section=header&text=Gokul%20Das%20Girish%20Kumar&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20%C2%B7%20LLM%20Applications%20%C2%B7%20RAG%20%C2%B7%20Backend&descAlignY=60&descSize=18" width="100%" alt="Gokul Das Girish Kumar banner"/>
+AI Intern at Spritle Software Solutions · B.E. AI & ML, Chennai Institute of Technology · B.S. Data Science, IIT Madras
 
-<a href="https://github.com/ggokuldas06">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=760&lines=I+build+Agentic+AI+systems;LLM-powered+apps+%E2%80%A2+RAG+%E2%80%A2+Multi-agent+workflows;Natural+language+%E2%86%92+SQL+%E2%86%92+insight;FastAPI+%2B+LangGraph+back+ends+%E2%80%A2+Vue+front+ends" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/ggokuldas06?tab=followers"><img src="https://img.shields.io/github/followers/ggokuldas06?label=Followers&style=for-the-badge&color=2563EB&labelColor=0D1117&logo=github" alt="Followers"/></a>
-<img src="https://komarev.com/ghpvc/?username=ggokuldas06&style=for-the-badge&color=14B8A6&label=PROFILE+VIEWS&labelColor=0D1117" alt="Profile views"/>
-<a href="https://www.linkedin.com/in/gokul-das-girish-kumar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/></a>
-<a href="mailto:gokuldasgirishkumar@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/gokul-das-girish-kumar) · [Email](mailto:gokuldasgirishkumar@gmail.com)
 
 ---
 
-## 🧭 About Me
+## About
 
-I’m **Gokul Das** — an AI &amp; ML undergrad pursuing a **B.E. in Artificial Intelligence &amp; Machine Learning** at **Chennai Institute of Technology** (CGPA 8.76) alongside a **B.S. in Data Science** at **IIT Madras** (CGPA 8.13). I build **agentic AI systems**, LLM-powered applications, and data-driven products — the kind that translate messy natural-language intent into real, verifiable action.
+I build software that turns natural-language requests into verifiable actions: multi-agent workflows, retrieval systems that cite their sources, and tools that run on private or on-device models. Most of my work is in Python, with FastAPI and LangGraph at the core.
 
-- 🤖 **Building agentic AI** — multi-agent workflows with **LangGraph** + **LangChain**, custom **MCP** servers, query validation, self-correction, and security guardrails.
-- 🧠 **Deep on RAG &amp; retrieval** — hybrid retrieval (BM25 + semantic search), hierarchical chunking, citation-backed generation, and privacy-preserving offline assistants.
-- 🛠️ **Backend by default** — **FastAPI**, Django, and Flask on PostgreSQL/Redis, with Celery, SQLAlchemy, and real deployments.
-- 🏆 **Hackathon builder** — 2nd at *Pragyan × Kanini* (1,300+ teams), 3rd at *KHacks 3.0* (1,250+ teams), 3rd at *CIT Code-a-thon* (2,600+).
-- 📜 **Patent holder** — Power Theft Detection (Patent #202541104584A).
-- 🌱 **Currently going deeper on** on-device LLM optimization, agent observability, and latency-aware inference pipelines.
-- 🤝 **Open to collaborating on** applied AI, agentic systems, and developer tools.
+I am currently focused on on-device LLM optimization, agent observability, and latency-aware inference. I am open to collaborating on applied AI, agentic systems, and developer tools.
 
----
+## Selected Projects
 
-## 🧰 Tech Stack
+### AI Database Analyst (AIDB)
 
-<div align="center">
+Converts plain-English business questions into SQL queries and analytical reports.
 
-<sub>Every tool here is something I actually build with — sourced from my projects, internships, and resume.</sub>
+- Answers in under 4 seconds on average across databases with more than 100,000 records.
+- Discovers schemas at runtime through a custom MCP server, so no schema has to be defined in advance.
+- Validates and corrects its own queries, with guardrails against prompt injection and unsafe SQL.
 
-<br/><br/>
+`Python` `FastAPI` `LangGraph` `MCP` `PostgreSQL` `Vue.js`
 
-<b>🧠 Languages</b><br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,bash&theme=dark" alt="Python, C++, JavaScript, HTML, CSS, Bash" height="48" />
+### LegalAI
 
-<br/><br/>
+A fully offline legal assistant that keeps confidential documents on the local machine.
 
-<b>🤖 AI / ML · Generative &amp; Agentic AI</b><br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="TensorFlow, scikit-learn" height="48" />
-<br/>
-<img src="https://img.shields.io/badge/LangGraph-FF6F61?style=for-the-badge" alt="LangGraph" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/RAG%20%2F%20Semantic%20Search-1A7F64?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG / Semantic Search" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-6C2BD9?style=for-the-badge" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/NLP-111F68?style=for-the-badge&logo=spacy&logoColor=white" alt="NLP" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+- Combines BM25 and semantic search over hierarchically chunked documents, with agentic routing for cross-document reasoning.
+- Handles summarization, clause extraction, and IRAC-based legal reasoning with cited answers.
+- Works across PDFs, scanned documents, and images.
 
-<br/><br/>
+`Django REST` `Vue.js` `Ollama` `BM25`
 
-<b>⚙️ Backend · Frameworks</b><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask&theme=dark" alt="FastAPI, Django, Flask" height="48" />
-<br/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
-<img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+### SeniorCare
 
-<br/><br/>
+A voice-first elder-care platform with a custom Android launcher and guardian monitoring.
 
-<b>🗄️ Databases · Cloud · Tooling</b><br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,azure,git,github,linux&theme=dark" alt="PostgreSQL, SQLite, Redis, Azure, Git, GitHub, Linux" height="48" />
+- Classifies user intent with over 90% accuracy using a hybrid TF-IDF and LLM pipeline.
+- Delivers real-time communication, medication reminders, and guardian alerts over WebSockets, with secure device pairing.
 
-<br/><br/>
+`Kotlin` `FastAPI` `scikit-learn` `React Native` `Node.js`
 
-<b>🎨 Frontend · Mobile</b><br/>
-<img src="https://skillicons.dev/icons?i=vue,react&theme=dark" alt="Vue.js, React Native" height="48" />
+### AICode CLI
 
-</div>
+A command-line coding assistant that builds software projects from natural-language requirements.
 
----
+- Coordinates agents for planning, code generation, execution, and iterative debugging.
+- Runs generated code in a sandbox and keeps project state between sessions.
 
-## 🚀 Featured Projects
+`Python` `LangGraph` `LangChain` `OpenAI` `Gemini` `Typer`
 
-### 🗃️ [AI Database Analyst (AIDB)](https://github.com/ggokuldas06) — Natural language → SQL → insight
-An **agentic AI platform** that turns plain-English business requests into SQL queries and analytical reports — with query validation and self-correction built in.
+## Experience
 
-- **Highlights:** processes requests in **under 4 seconds** average response time across databases with **100K+ records**.
-- **Architecture:** custom **MCP server** for dynamic schema discovery + PostgreSQL execution (no predefined schemas needed) → **LangGraph** multi-agent workflow with validation, self-correction, and guardrails against prompt injection and unsafe SQL.
-- **Stack:** `Python` · `FastAPI` · `LangGraph` · `MCP` · `PostgreSQL` · `Vue.js`
+**AI Intern, Spritle Software Solutions** · Apr 2026 – Present
 
-### 💻 [AICode CLI](https://github.com/ggokuldas06) — AI coding assistant from natural language
-Generates, executes, tests, and debugs full software projects straight from natural-language requirements.
+- Working on on-device vision LLMs (Qwen3-VL, Gemma 3n, PaliGemma) for automotive damage detection and repair-cost estimation.
+- Built a voice-routing agent for truck drivers using Google ADK and a custom MCP server.
+- Work on Jira automation and agent observability with CyberGym and OpenLLMetry.
 
-- **Pipeline:** multi-agent workflow for planning → code generation → execution → iterative debugging, with sandboxed execution and persistent project state.
-- **Stack:** `Python` · `LangGraph` · `LangChain` · `OpenAI` · `Gemini` · `Typer`
+**AI Intern, Artificial Intelligence Lab (Centre of Excellence)** · Nov 2025
 
-### 🧓 [SeniorCare](https://github.com/ggokuldas06) — AI-assisted elder care platform
-A voice-first elder-care system with a custom Android launcher and guardian monitoring.
+- Built LegalAI, the offline multimodal RAG assistant described above.
 
-- **Features:** hybrid NLP pipeline combining **TF-IDF + LLM inference** for **90%+ intent classification accuracy**, real-time communication, medication reminders, and alert routing via WebSockets with secure device pairing.
-- **Stack:** `Kotlin` · `FastAPI` · `Scikit-Learn` · `React Native` · `Node.js`
+## Technical Skills
 
-### ⚖️ [LegalAI](https://github.com/ggokuldas06) — Offline privacy-preserving legal assistant
-A fully **offline, multimodal Agentic RAG** legal assistant built during my AI Lab internship.
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, C++, JavaScript, Kotlin, SQL, Bash |
+| **AI and ML** | LangGraph, LangChain, MCP, Google ADK, Ollama, OpenAI, Gemini, TensorFlow, scikit-learn, Pandas, NumPy |
+| **Backend** | FastAPI, Django, Flask, SQLAlchemy, Celery |
+| **Data and infrastructure** | PostgreSQL, SQLite, Redis, Azure, Linux, Git |
+| **Frontend and mobile** | Vue.js, React Native, HTML, CSS |
 
-- **Architecture:** hierarchical chunking + hybrid retrieval (**BM25 + semantic search**) + multi-stage agentic document routing for cross-document reasoning, all running on local LLMs via **Ollama**.
-- **Capabilities:** document summarization, clause extraction, and **IRAC-based** legal reasoning with citation-backed generation across PDFs, scanned documents, and images.
-- **Stack:** `Django REST` · `Vue.js` · `Ollama` · `local LLMs` · `BM25`
+## Recognition
 
-> 🔬 **Also worth a look:** on-device vision LLM work (Qwen3-VL, Gemma 3n, PaliGemma) for automotive damage detection, and a voice-routing agent for truck drivers built with Google ADK + a custom MCP server.
+| Achievement | Result |
+| :--- | :--- |
+| **Pragyan × Kanini Hackathon** | 2nd place of 1,300+ teams |
+| **KHacks 3.0** (2026) | 3rd place of 1,250+ teams |
+| **CIT Code-a-thon** (2025) | 3rd place of 2,600+ |
+| **LeetCode** | Knight, peak rating 2015, 812+ problems solved |
+| **Patent** | Power Theft Detection, No. 202541104584A |
+
+## Education and Certifications
+
+**B.E. Computer Science (AI & ML)**, Chennai Institute of Technology · CGPA 8.76 · 2024–2028<br>
+**B.S. Data Science**, IIT Madras · CGPA 8.13 · 2024–2028
+
+- Claude Certified Architect – Foundations
+- Microsoft Azure Data Fundamentals
+- PCAP – Certified Associate Python Programmer
+- HackerRank Advanced SQL
+- IIT Madras Foundation in Data Science
 
 ---
 
-## 💼 Experience
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="56">🧪</td>
-    <td><b>AI Intern — Spritle Software Solutions</b> &nbsp;·&nbsp; <i>Apr 2026 – curr </i><br/><sub>On-device vision LLMs for automotive damage detection &amp; repair-cost estimation · voice-routing agent (Google ADK + MCP) · Jira automation &amp; agent observability with CyberGym + OpenLLMetry.</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="56">🔬</td>
-    <td><b>AI Intern — Artificial Intelligence Lab (Centre of Excellence)</b> &nbsp;·&nbsp; <i>Nov 2025</i><br/><sub>Built LegalAI — an offline multimodal Agentic RAG legal assistant with hybrid retrieval and privacy-preserving cross-document reasoning.</sub></td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🏆 Achievements &amp; Recognition
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="56">📜</td>
-    <td><b>Patent #202541104584A</b> &nbsp;·&nbsp; <i>Power Theft Detection</i></td>
-  </tr>
-  <tr>
-    <td align="center" width="56">🥈</td>
-    <td><b>Pragyan × Kanini</b> — 2nd Place &nbsp;<sub>/ 1,300+ teams</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="56">🥉</td>
-    <td><b>KHacks 3.0 (2026)</b> — 3rd Place <sub>/ 1,250+ teams</sub> &nbsp;&nbsp;•&nbsp;&nbsp; <b>CIT Code-a-thon 2025</b> — 3rd Place <sub>/ 2,600+</sub></td>
-  </tr>
-</table>
-
-&nbsp;
-
-`🧩 Competitive Programming`
-
-![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20%7C%20Max%20Rating%202015%20%7C%20812%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117)
-
-`🎓 Certifications`
-
-![Azure](https://img.shields.io/badge/Microsoft-Azure%20Data%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0D1117)
-![Claude](https://img.shields.io/badge/Claude-Certified%20Architect%20Foundations-D97757?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0D1117)
-![PCAP](https://img.shields.io/badge/PCAP-Associate%20Python%20Programmer-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117)
-![IITM](https://img.shields.io/badge/IIT%20Madras-Foundation%20in%20Data%20Science-2E7D32?style=for-the-badge&labelColor=0D1117)
-![HackerRank](https://img.shields.io/badge/HackerRank-Advanced%20SQL-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0D1117)
-
-<sub>🎓 <b>B.E. CSE (AI &amp; ML)</b> · Chennai Institute of Technology · CGPA <b>8.76</b> &nbsp;|&nbsp; <b>B.S. Data Science</b> · IIT Madras · CGPA <b>8.13</b> &nbsp;|&nbsp; 2024–2028</sub>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ggokuldas06&show_icons=true&hide_border=true&title_color=14B8A6&icon_color=2563EB&text_color=c9d1d9&bg_color=0D1117&cache_seconds=1800" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com/?user=ggokuldas06&hide_border=true&background=0D1117&stroke=14B8A6&ring=2563EB&fire=EA4335&currStreakLabel=14B8A6" alt="GitHub streak"/>
-
-<br/>
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ggokuldas06&layout=compact&hide_border=true&title_color=14B8A6&text_color=c9d1d9&bg_color=0D1117&cache_seconds=1800" alt="Top languages"/>
-
-</div>
-
----
-
-## 🌐 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gokul%20Das%20Girish%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/gokul-das-girish-kumar)
-[![GitHub](https://img.shields.io/badge/GitHub-ggokuldas06-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/ggokuldas06)
-[![Email](https://img.shields.io/badge/Email-gokuldasgirishkumar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:gokuldasgirishkumar@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<h3><i>“Float like a Cadillac, sting like a Beemer.”</i> ⚡</h3>
-
-<sub><i>Always building. Always learning.</i> 🚀</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34D399,50:059669,100:0D1117&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
+<p align="center"><i>“Float like a Cadillac, sting like a Beemer.”</i></p>
