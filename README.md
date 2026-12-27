@@ -49,7 +49,7 @@ AI/ML and data science student building end-to-end software, with a focus on mac
 
 <img src="assets/contributions.svg" width="100%" alt="GitHub contributions over the last year">
 
-**LeetCode:** Knight, peak rating 2015, 812+ problems solved
+<a href="https://leetcode.com/u/gokuldas06/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode, gokuldas06: Knight badge, with problems solved by difficulty and contest rating history"></a>
 
 ## Credentials
 
