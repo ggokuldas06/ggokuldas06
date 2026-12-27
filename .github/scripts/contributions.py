@@ -7,7 +7,7 @@ import urllib.request
 
 SVG = "assets/contributions.svg"
 COLORS = {
-    "NONE": "#151B23",
+    "NONE": "#1A2A21",
     "FIRST_QUARTILE": "#033A16",
     "SECOND_QUARTILE": "#196C2E",
     "THIRD_QUARTILE": "#2EA043",

@@ -6,7 +6,7 @@ import urllib.request
 
 SVG = "assets/leetcode.svg"
 USER = os.environ.get("LEETCODE_USER", "gokuldas06")
-TEXT, MUTED, LINE, FILL, TRACK = "#F0F6FC", "#9198A1", "#30363D", "#2EA043", "#21262D"
+TEXT, MUTED, LINE, FILL, TRACK = "#F0F6FC", "#9198A1", "#264033", "#2EA043", "#1D3327"
 QUERY = """query($u: String!) {
   allQuestionsCount { difficulty count }
   matchedUser(username: $u) { submitStatsGlobal { acSubmissionNum { difficulty count } } }
@@ -83,7 +83,7 @@ def draw(data):
         marks.append((points[at_peak], peak, px, py - 10, "middle"))
     for (x, y), rating, tx, ty, anchor in marks:
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#3FB950" '
-                   'stroke="#0D1117" stroke-width="2"/>')
+                   'stroke="#0D1A14" stroke-width="2"/>')
         out.append(text(f"{tx:.1f}", f"{ty:.1f}", f"{int(rating):,}", 15, TEXT, anchor=anchor))
     return "".join(out)
 
