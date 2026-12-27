@@ -1,0 +1,65 @@
+<img src="assets/header.svg" width="100%" alt="Gokul Das Girish Kumar. Agentic AI, retrieval systems and the backends that run them. Chennai, India.">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gokul-das-girish-kumar"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/btn-repos.svg" height="42" alt="Repositories"></a>
+</p>
+
+I'm an AI Intern at **Spritle Software Solutions**, studying AI & ML at Chennai Institute of Technology and Data Science at IIT Madras. I build software that turns natural-language requests into verifiable actions. Right now I'm working on on-device LLM optimization, agent observability and latency-aware inference.
+
+I'm open to collaborating on applied AI, agentic systems and developer tools.
+
+## Projects
+
+<!-- Replace each href below with the project's own repository URL. -->
+<a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/aidb.svg" width="100%" alt="AI Database Analyst: turns plain-English business questions into validated SQL and analytical reports. Under 4 seconds average on databases of 100K+ records."></a>
+<a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/legalai.svg" width="100%" alt="LegalAI: an offline legal assistant that answers across documents and cites where it looked."></a>
+<a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/seniorcare.svg" width="100%" alt="SeniorCare: a voice-first elder-care platform with a custom Android launcher and guardian alerts. Over 90% intent classification accuracy."></a>
+<a href="https://github.com/ggokuldas06?tab=repositories"><img src="assets/aicode.svg" width="100%" alt="AICode CLI: a coding assistant that plans, writes, runs and debugs projects from a plain request."></a>
+
+<details>
+<summary><b>How they work</b></summary>
+
+- **AI Database Analyst** discovers schemas at runtime through a custom MCP server. A LangGraph workflow validates and corrects each query, with guardrails against prompt injection and unsafe SQL.
+- **LegalAI** combines BM25 and semantic search over hierarchically chunked documents. It handles summaries, clause extraction and IRAC reasoning across PDFs, scans and images.
+- **SeniorCare** classifies intent with a hybrid TF-IDF and LLM pipeline. Alerts are routed over WebSockets, with secure device pairing.
+- **AICode CLI** coordinates agents for planning, code generation, execution and iterative debugging.
+
+</details>
+
+## Experience
+
+**AI Intern, Spritle Software Solutions** · Apr 2026 – Present
+
+- On-device vision LLMs (Qwen3-VL, Gemma 3n, PaliGemma) for automotive damage detection and repair-cost estimation
+- A voice-routing agent for truck drivers, built with Google ADK and a custom MCP server
+- Jira automation and agent observability with CyberGym and OpenLLMetry
+
+**AI Intern, Artificial Intelligence Lab (Centre of Excellence)** · Nov 2025
+
+- Built LegalAI, the offline multimodal RAG assistant above
+
+## Stack
+
+<img src="assets/stack.svg" width="100%" alt="Python, C++, JavaScript, Kotlin, Bash, SQL, LangGraph, LangChain, MCP, Google ADK, Ollama, OpenAI, Gemini, TensorFlow, scikit-learn, Pandas, NumPy, FastAPI, Django, Flask, SQLAlchemy, Celery, PostgreSQL, SQLite, Redis, Azure, Linux, Git, Vue.js, React Native, HTML, CSS">
+
+## Hackathons
+
+<img src="assets/hackathons.svg" width="100%" alt="2nd of 1,300+ teams at Pragyan × Kanini. 3rd of 1,250+ teams at KHacks 3.0, 2026. 3rd of 2,600+ at CIT Code-a-thon, 2025.">
+
+## Activity
+
+<img src="assets/contributions.svg" width="100%" alt="GitHub contributions over the last year">
+
+**LeetCode:** Knight, peak rating 2015, 812+ problems solved
+
+## Credentials
+
+- **Patent:** Power Theft Detection, No. 202541104584A
+- **B.E. Computer Science (AI & ML)**, Chennai Institute of Technology, CGPA 8.76, 2024–2028
+- **B.S. Data Science**, IIT Madras, CGPA 8.13, 2024–2028
+- **Certifications:** Claude Certified Architect – Foundations, Azure Data Fundamentals, PCAP Python, HackerRank Advanced SQL, IIT Madras Foundation in Data Science
+
+<br>
+
+<img src="assets/footer.svg" width="100%" alt="“Float like a Cadillac, sting like a Beemer.”">
